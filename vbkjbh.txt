@@ -1,0 +1,29 @@
+$begin 'General Info'
+	ProductName='Ansys® Electromagnetics Student '
+	BuildInfo='Release 2025 R2  (Build: 2025-05-16 12:03:40)'
+	ExeInfo='Executing from C:\\Program Files\\ANSYS Inc\\ANSYS Student\\v252\\AnsysEM\\ansysedtsv.exe'
+$end 'General Info'
+
+$begin 'Installed Components'
+	Component1='HFSS'
+	Component2='Q3D Extractor'
+	Component3='2D Extractor'
+	Component4='Maxwell 3D'
+	Component5='Maxwell 2D'
+	Component6='RMxprt'
+	Component7='Maxwell Circuit'
+	Component8='Icepak'
+	Component9='Circuit Design'
+	Component10='Twin Builder'
+$end 'Installed Components'
+
+$begin 'License Info'
+	FlexlmVersion='2025.0506'
+	AdminDir='C:\\Program Files\\ANSYS Inc\\ANSYS Student\\Shared Files\\Licensing'
+	CustomerNumber='1055371'
+	LicenseFiles('C:\\Program Files\\ANSYS Inc\\ANSYS Student\\Shared Files\\Licensing\\ansyslmd.ini')
+	ActiveServers()
+	ActiveHostIds()
+	Provider='Ansys Common Licensing'
+	'ANSYSLI Version'='2025.2.0'
+$end 'License Info'
